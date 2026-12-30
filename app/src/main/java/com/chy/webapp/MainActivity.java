@@ -28,7 +28,8 @@ import java.io.IOException;
 public class MainActivity extends AppCompatActivity {
 
     private static final int REQ_CAMERA_PERMISSION = 1001;
-    private static final String WEB_URL = "https://script.google.com/macros/s/AKfycbzI3PW3wA6RMGuSfcl7eGEgEtiN0sVyugn-qJXrQ_D5oAU9pLOQSqgLV61i2e-8HkG9/exec";
+    private static final String WEB_URL =
+        "https://script.google.com/macros/s/AKfycbzI3PW3wA6RMGuSfcl7eGEgEtiN0sVyugn-qJXrQ_D5oAU9pLOQSqgLV61i2e-8HkG9/exec";
 
     private WebView webView;
     private PermissionRequest pendingPermissionRequest;
